@@ -1,0 +1,5 @@
+{
+  "name": "Remix: CV Analyzer AI",
+  "description": "An HR expert AI that analyzes candidate CVs against job requirements.",
+  "requestFramePermissions": []
+}
